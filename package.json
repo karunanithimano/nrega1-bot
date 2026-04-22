@@ -1,0 +1,12 @@
+{
+  "name": "nrega-keygen-bot",
+  "version": "1.0.0",
+  "description": "NREGA eKYC License Key Generator Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
